@@ -1,1 +1,1 @@
-Welcome to the entrepreneurism-ethics wiki!
+Welcome to the Home&Healthy wiki!
