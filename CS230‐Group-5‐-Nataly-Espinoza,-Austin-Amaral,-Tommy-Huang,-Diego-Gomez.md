@@ -1,1 +1,1 @@
-Welcome to the home & healthy wiki!
+Welcome to the Home&Healthy wiki!
