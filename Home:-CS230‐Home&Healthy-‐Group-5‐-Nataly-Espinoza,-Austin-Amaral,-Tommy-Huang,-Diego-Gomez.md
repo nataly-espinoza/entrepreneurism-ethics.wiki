@@ -4,4 +4,4 @@ Welcome to the entrepreneurism-ethics wiki!
 
 [Home&Healthy Presentation](https://drive.google.com/file/d/1fpN8y7yEZkKpRCKFcw2CAIEjOggIrcWK/view?usp=sharing)
 
-[Home&Healthy Youtube Link] https://youtu.be/GqwnpgreK1Q
+[Home&Healthy Youtube Link] (https://youtu.be/GqwnpgreK1Q)
