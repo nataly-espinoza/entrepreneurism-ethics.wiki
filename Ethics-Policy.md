@@ -1,3 +1,5 @@
+3.A. Core Items
+
 1. Data Privacy and User Consent
 Home & Healthy Inc. Stands firm on something really important You see in today's digital age data privacy matters a lot. Personal and biometric data are the things we protect. Furthermore, people need to be fully informed with their information. They need to be in control. Consent it’s explicit here not implied. It’s always explicit so every user knows exactly what they agree to and when they can withdraw or delete their data. In 2023 the policy around data data privacy became more urgent and it is something that every company must pay attention to. It builds trust. People feel safe knowing their user autonomy is respected. Moving on algorithmic fairness also matters; we must keep our artificial intelligence systems fair, inclusive, and accurate and bias prevention. It is essential for demographics.
 2. Algorithmic Fairness and Bias Prevention
